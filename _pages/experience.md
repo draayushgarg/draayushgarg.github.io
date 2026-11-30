@@ -40,6 +40,7 @@ Aayush is serving/served as the Chair and Organizing Committee Member for the fo
 **Program Committee Member**
 
 Aayush is serving/served as the Program Committee Member for the following Conference tracks/workshops:
+- **IEEE International Conference on Software Testing, Verification and Validation (ICST) 2027**, [Research Track](https://conf.researchr.org/profile/icst-2027/aayushgarg).
 - **IEEE International Conference on Software Analysis, Evolution, and Reengineering (SANER) 2027**, [Industry Track](https://conf.researchr.org/track/saner-2027/saner-2027-industrial-track).
 - **ACM International Conference on the Foundations of Software Engineering (FSE) 2027**, [Industry Track](https://conf.researchr.org/track/fse-2027/fse-2027-industry-papers).
 - **ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA) 2026**, [Tool Demonstrations Track](https://conf.researchr.org/track/issta-2026/splash-issta-2026-posters-and-tool-demonstrations).
