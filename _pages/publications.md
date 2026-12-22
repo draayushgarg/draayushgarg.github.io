@@ -76,6 +76,10 @@ PhD Dissertation (2023), University of Luxembourg.<br>
 Preprints
 -------------------
 
+* **"Mitigating Non-Determinism in LLM-Based Judges through Ensembling."**<br>
+_**Aayush Garg**, Jordi Cabot, Renzo Degiovanni._<br>
+[preprint](https://arxiv.org/abs/2612.31630) | [PDF](https://arxiv.org/pdf/2612.31630)
+
 * **"A Survey of Cyber Range Training Exercise Scenario Description Generation and Execution."**<br>
 _**Aayush Garg**, Abdelwahab Boualouache, Adnan Imeri, Uwe Roth._<br>
 [preprint](https://doi.org/10.36227/techrxiv.175942879.94813577/v1) | [PDF](https://draayushgarg.github.io/files/A_Survey_of_Cyber_Range_Training_Exercise_Scenario_Description_Generation_and_Execution.pdf)
