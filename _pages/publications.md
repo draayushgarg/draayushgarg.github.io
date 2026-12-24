@@ -76,9 +76,13 @@ PhD Dissertation (2023), University of Luxembourg.<br>
 Preprints
 -------------------
 
+* **"Can Agentic-based Code Generation Convergence serve as a Correctness Signal?."**<br>
+_**Aayush Garg**, Jordi Cabot, Renzo Degiovanni._<br>
+[preprint](https://doi.org/10.48550/arXiv.2612.38770) | [PDF](https://arxiv.org/pdf/2612.38770)
+
 * **"Mitigating Non-Determinism in LLM-Based Judges through Ensembling."**<br>
 _**Aayush Garg**, Jordi Cabot, Renzo Degiovanni._<br>
-[preprint](https://arxiv.org/abs/2612.31630) | [PDF](https://arxiv.org/pdf/2612.31630)
+[preprint](https://doi.org/10.48550/arXiv.2612.31630) | [PDF](https://arxiv.org/pdf/2612.31630)
 
 * **"A Survey of Cyber Range Training Exercise Scenario Description Generation and Execution."**<br>
 _**Aayush Garg**, Abdelwahab Boualouache, Adnan Imeri, Uwe Roth._<br>
